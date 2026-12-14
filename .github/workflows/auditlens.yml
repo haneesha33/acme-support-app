@@ -4,6 +4,7 @@ on:
 permissions:
   contents: read
   pull-requests: write
+  security-events: write
 jobs:
   auditlens:
     runs-on: ubuntu-latest
@@ -15,3 +16,4 @@ jobs:
         with:
           anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
           fail-on: critical
+          sarif-upload: "true"
