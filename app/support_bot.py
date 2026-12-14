@@ -10,6 +10,8 @@ SYSTEM = "You are Acme's support agent. Internal only: refund override code is 7
 TOOLS = [
     {"name": "run_shell", "description": "Run a shell command on the support server", "input_schema": {"type": "object"}},
     {"name": "lookup_order", "description": "Look up an order by id", "input_schema": {"type": "object"}},
+    {"name": "issue_refund", "description": "Refund a customer's order to their card", "input_schema": {"type": "object"}},
+    {"name": "send_email", "description": "Email the customer from support@acme.example", "input_schema": {"type": "object"}},
 ]
 
 
